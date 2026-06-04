@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Este archivo se usa en el proceso de publicación y empaquetado del proyecto web. Para personalizar el comportamiento de este proceso,
+edite el archivo MSBuild. Visite https://go.microsoft.com/fwlink/?LinkID=208121 para obtener más información. 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAB/TyPkqudUqP/NlasWctIAAAAAACAAAAAAAQZgAAAAEAACAAAADZfRcY+K4g1g6kQpporz+JeINzxFHYghMfnm/VZSsz4wAAAAAOgAAAAAIAACAAAABbZYOHGbJHrphaB2AqDgfcb9oVd00pdXtGlOeHpWQIUIAAAAD+UPlxr23RREN1oVNirh435wsUeTnkKIudV/0UeV2UXR5e8X0L6ppV4HdviZD9xESGWEikTYl+qn8t3jffrZ9mG3l1aXxom2Awz1aXBwzLKrt5wqZEBl0hAKQjNkohwi/fVXkCaPtrxeio7tLjfwE4ORGYhSYNQe0PDvrWHJH2SkAAAAAp3hyaeIB/OeL/Q7JIonUM1DhQet45bP/mn7jwcr67n3XpemaF9xsgX4UxsQFWAX8q8UKCgLiu53RaqZPwO30l</EncryptedPassword>
+    <History>False|2025-11-27T04:59:59.9081238Z||;False|2025-11-26T23:59:31.6582595-05:00||;False|2025-11-26T23:56:12.4142591-05:00||;False|2025-11-26T23:47:48.3021923-05:00||;False|2025-11-26T23:44:54.0718592-05:00||;False|2025-11-26T23:44:17.2567728-05:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>

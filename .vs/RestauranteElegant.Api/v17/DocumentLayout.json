@@ -1,0 +1,308 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\restauranteelegant.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:restauranteelegant.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\models\\plato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:models\\plato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\controllers\\platoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:controllers\\platoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\controllers\\facturascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:controllers\\facturascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\migrations\\20251201032629_addfactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:migrations\\20251201032629_addfactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\models\\facturadetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:models\\facturadetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A01D-54AB-4129-83A9-CDADA80F6DE3}|..\\RestauranteElegant.Tests\\RestauranteElegant.Tests.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.tests\\unittests\\facturatests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\migrations\\20251020025750_inicialazure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:migrations\\20251020025750_inicialazure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\migrations\\20251019071018_iniciallimpia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:migrations\\20251019071018_iniciallimpia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|c:\\users\\andres\\music\\restaurantelegant\\restauranteelegant.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A45819EB-D84D-4A5B-A666-0D7251B92DFA}|RestauranteElegant.Api.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAC0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T01:51:05.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Plato.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Models\\Plato.cs",
+              "RelativeDocumentMoniker": "Models\\Plato.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Models\\Plato.cs",
+              "RelativeToolTip": "Models\\Plato.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T01:50:58.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Data\\appDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\appDbContext.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Data\\appDbContext.cs",
+              "RelativeToolTip": "Data\\appDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:43:38.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:44:42.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "Data\\SeedData.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Data\\SeedData.cs",
+              "RelativeToolTip": "Data\\SeedData.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:18:13.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAgwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:42:32.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RestauranteElegant.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\RestauranteElegant.Api.csproj",
+              "RelativeDocumentMoniker": "RestauranteElegant.Api.csproj",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\RestauranteElegant.Api.csproj",
+              "RelativeToolTip": "RestauranteElegant.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-26T23:38:23.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PedidosController.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Controllers\\PedidosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PedidosController.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Controllers\\PedidosController.cs",
+              "RelativeToolTip": "Controllers\\PedidosController.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T01:51:18.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FacturasController.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Controllers\\FacturasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FacturasController.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Controllers\\FacturasController.cs",
+              "RelativeToolTip": "Controllers\\FacturasController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAQwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T03:16:29.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20251201032629_AddFactura.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Migrations\\20251201032629_AddFactura.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251201032629_AddFactura.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Migrations\\20251201032629_AddFactura.cs",
+              "RelativeToolTip": "Migrations\\20251201032629_AddFactura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T03:26:30.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FacturaDetalle.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Models\\FacturaDetalle.cs",
+              "RelativeDocumentMoniker": "Models\\FacturaDetalle.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Models\\FacturaDetalle.cs",
+              "RelativeToolTip": "Models\\FacturaDetalle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T03:14:31.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PlatosController.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Controllers\\PlatosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PlatosController.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Controllers\\PlatosController.cs",
+              "RelativeToolTip": "Controllers\\PlatosController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAcwHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:42:06.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FacturaTests.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\UnitTests\\FacturaTests.cs",
+              "RelativeDocumentMoniker": "..\\RestauranteElegant.Tests\\UnitTests\\FacturaTests.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\UnitTests\\FacturaTests.cs",
+              "RelativeToolTip": "..\\RestauranteElegant.Tests\\UnitTests\\FacturaTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:04:19.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Models\\Pedido.cs",
+              "RelativeDocumentMoniker": "Models\\Pedido.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Models\\Pedido.cs",
+              "RelativeToolTip": "Models\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:44:31.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20251019071018_InicialLimpia.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Migrations\\20251019071018_InicialLimpia.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251019071018_InicialLimpia.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Migrations\\20251019071018_InicialLimpia.cs",
+              "RelativeToolTip": "Migrations\\20251019071018_InicialLimpia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:44:17.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251020025750_InicialAzure.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Migrations\\20251020025750_InicialAzure.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251020025750_InicialAzure.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Migrations\\20251020025750_InicialAzure.cs",
+              "RelativeToolTip": "Migrations\\20251020025750_InicialAzure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:44:24.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Services\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "Services\\JwtTokenService.cs",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Services\\JwtTokenService.cs",
+              "RelativeToolTip": "Services\\JwtTokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T04:34:07.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T05:45:25.511Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

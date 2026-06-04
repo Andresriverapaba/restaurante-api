@@ -1,0 +1,136 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.2.1"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1779346729000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "RestauranteBackend"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "C:\\Users\\Andres\\Music\\RestaurantElegant"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api"
+    },
+    {
+      "key": "sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "A45819EB-D84D-4A5B-A666-0D7251B92DFA,1882A01D-54AB-4129-83A9-CDADA80F6DE3"
+    },
+    {
+      "key": "A45819EB-D84D-4A5B-A666-0D7251B92DFA.sonar.projectKey",
+      "value": "RestauranteBackend:A45819EB-D84D-4A5B-A666-0D7251B92DFA"
+    },
+    {
+      "key": "A45819EB-D84D-4A5B-A666-0D7251B92DFA.sonar.projectName",
+      "value": "RestauranteElegant.Api"
+    },
+    {
+      "key": "A45819EB-D84D-4A5B-A666-0D7251B92DFA.sonar.projectBaseDir",
+      "value": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api"
+    },
+    {
+      "key": "A45819EB-D84D-4A5B-A666-0D7251B92DFA.sonar.working.directory",
+      "value": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "A45819EB-D84D-4A5B-A666-0D7251B92DFA.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "A45819EB-D84D-4A5B-A666-0D7251B92DFA.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "A45819EB-D84D-4A5B-A666-0D7251B92DFA.sonar.sources",
+      "value": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Controllers\\FacturasController.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Controllers\\PedidosController.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Controllers\\PlatosController.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Controllers\\UsuariosController.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Data\\appDbContext.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Data\\AppDbContextFactory.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Data\\SeedData.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Migrations\\20251019071018_InicialLimpia.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Migrations\\20251019071018_InicialLimpia.Designer.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Migrations\\20251020025750_InicialAzure.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Migrations\\20251020025750_InicialAzure.Designer.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Migrations\\20251201032629_AddFactura.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Migrations\\20251201032629_AddFactura.Designer.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Migrations\\AppDbContextModelSnapshot.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Models\\Factura.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Models\\FacturaDetalle.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Models\\Pedido.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Models\\Plato.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Models\\Usuario.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Program.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Services\\JwtTokenService.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Debug\\net8.0\\RestauranteElegant.Api.GlobalUsings.g.cs,\"C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs\",C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Debug\\net8.0\\RestauranteElegant.Api.AssemblyInfo.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Debug\\net8.0\\RestauranteElegant.Api.MvcApplicationPartsAssemblyInfo.cs,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\appsettings.Development.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\appsettings.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\RestauranteElegant.Api.http,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Properties\\launchSettings.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Properties\\ServiceDependencies\\api-restaurant-elegant - Zip Deploy\\profile.arm.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Properties\\ServiceDependencies\\restauranteelegant-api - Web Deploy\\profile.arm.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Properties\\PublishProfiles\\api-restaurant-elegant - FTP.pubxml,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Properties\\PublishProfiles\\api-restaurant-elegant - Web Deploy.pubxml,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Properties\\PublishProfiles\\api-restaurant-elegant - Zip Deploy.pubxml,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Properties\\PublishProfiles\\api-restaurant-elegant - Zip Deploy1.pubxml,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\Properties\\PublishProfiles\\restauranteelegant-api - Web Deploy.pubxml,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\.config\\dotnet-tools.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\project.assets.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\RestauranteElegant.Api.csproj.nuget.dgspec.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\.vs\\RestauranteElegant.Api\\config\\applicationhost.config,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\.vs\\RestauranteElegant.Api\\v17\\DocumentLayout.backup.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\.vs\\RestauranteElegant.Api\\v17\\DocumentLayout.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\bin\\Debug\\net8.0\\appsettings.Development.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\bin\\Debug\\net8.0\\appsettings.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\bin\\Debug\\net8.0\\RestauranteElegant.Api.deps.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\bin\\Debug\\net8.0\\RestauranteElegant.Api.runtimeconfig.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\bin\\Debug\\net8.0\\RestauranteElegant.Api.staticwebassets.endpoints.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\bin\\Release\\net8.0\\appsettings.Development.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\bin\\Release\\net8.0\\appsettings.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\bin\\Release\\net8.0\\RestauranteElegant.Api.deps.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\bin\\Release\\net8.0\\RestauranteElegant.Api.runtimeconfig.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\bin\\Release\\net8.0\\RestauranteElegant.Api.staticwebassets.endpoints.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Debug\\net8.0\\ApiEndpoints.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Debug\\net8.0\\rjsmcshtml.dswa.cache.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Debug\\net8.0\\rjsmrazor.dswa.cache.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Debug\\net8.0\\rpswa.dswa.cache.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Debug\\net8.0\\staticwebassets.build.endpoints.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Debug\\net8.0\\staticwebassets.build.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\publish\\linux-x64\\project.assets.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\publish\\linux-x64\\RestauranteElegant.Api.csproj.nuget.dgspec.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\RestauranteElegant.Api.deps.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\rjsmcshtml.dswa.cache.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\rjsmrazor.dswa.cache.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\rpswa.dswa.cache.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\staticwebassets.build.endpoints.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\staticwebassets.build.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\staticwebassets.publish.endpoints.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\staticwebassets.publish.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\bin\\Release\\net8.0\\linux-x64\\appsettings.Development.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\bin\\Release\\net8.0\\linux-x64\\appsettings.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\bin\\Release\\net8.0\\linux-x64\\RestauranteElegant.Api.deps.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\bin\\Release\\net8.0\\linux-x64\\RestauranteElegant.Api.runtimeconfig.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\bin\\Release\\net8.0\\linux-x64\\RestauranteElegant.Api.staticwebassets.endpoints.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Debug\\net8.0\\EndpointInfo\\RestauranteElegant.Api.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\linux-x64\\RestauranteElegant.Api.deps.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\linux-x64\\rjsmcshtml.dswa.cache.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\linux-x64\\rjsmrazor.dswa.cache.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\linux-x64\\rpswa.dswa.cache.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\linux-x64\\staticwebassets.build.endpoints.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\linux-x64\\staticwebassets.build.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\linux-x64\\staticwebassets.publish.endpoints.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\linux-x64\\staticwebassets.publish.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\PubTmp\\Out\\appsettings.Development.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\PubTmp\\Out\\appsettings.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\PubTmp\\Out\\RestauranteElegant.Api.deps.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\PubTmp\\Out\\RestauranteElegant.Api.runtimeconfig.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\PubTmp\\Out\\RestauranteElegant.Api.staticwebassets.endpoints.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\PubTmp\\Out\\web.config,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\linux-x64\\PubTmp\\Out\\appsettings.Development.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\linux-x64\\PubTmp\\Out\\appsettings.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\linux-x64\\PubTmp\\Out\\RestauranteElegant.Api.deps.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\linux-x64\\PubTmp\\Out\\RestauranteElegant.Api.runtimeconfig.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\obj\\Release\\net8.0\\linux-x64\\PubTmp\\Out\\RestauranteElegant.Api.staticwebassets.endpoints.json"
+    },
+    {
+      "key": "A45819EB-D84D-4A5B-A666-0D7251B92DFA.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\.sonarqube\\out\\0"
+    },
+    {
+      "key": "A45819EB-D84D-4A5B-A666-0D7251B92DFA.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\.sonarqube\\out\\0\\Issues.json"
+    },
+    {
+      "key": "A45819EB-D84D-4A5B-A666-0D7251B92DFA.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\.sonarqube\\out\\0\\Telemetry.json"
+    },
+    {
+      "key": "1882A01D-54AB-4129-83A9-CDADA80F6DE3.sonar.projectKey",
+      "value": "RestauranteBackend:1882A01D-54AB-4129-83A9-CDADA80F6DE3"
+    },
+    {
+      "key": "1882A01D-54AB-4129-83A9-CDADA80F6DE3.sonar.projectName",
+      "value": "RestauranteElegant.Tests"
+    },
+    {
+      "key": "1882A01D-54AB-4129-83A9-CDADA80F6DE3.sonar.projectBaseDir",
+      "value": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests"
+    },
+    {
+      "key": "1882A01D-54AB-4129-83A9-CDADA80F6DE3.sonar.working.directory",
+      "value": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\.sonarqube\\out\\.sonar\\mod1"
+    },
+    {
+      "key": "1882A01D-54AB-4129-83A9-CDADA80F6DE3.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "1882A01D-54AB-4129-83A9-CDADA80F6DE3.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "1882A01D-54AB-4129-83A9-CDADA80F6DE3.sonar.tests",
+      "value": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\obj\\project.assets.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\obj\\RestauranteElegant.Tests.csproj.nuget.dgspec.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\bin\\Debug\\net8.0\\appsettings.Development.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\bin\\Debug\\net8.0\\appsettings.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\bin\\Debug\\net8.0\\RestauranteElegant.Api.deps.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\bin\\Debug\\net8.0\\RestauranteElegant.Api.runtimeconfig.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\bin\\Debug\\net8.0\\RestauranteElegant.Api.staticwebassets.endpoints.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\bin\\Debug\\net8.0\\RestauranteElegant.Tests.deps.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\bin\\Debug\\net8.0\\RestauranteElegant.Tests.runtimeconfig.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\bin\\Release\\net8.0\\appsettings.Development.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\bin\\Release\\net8.0\\appsettings.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\bin\\Release\\net8.0\\RestauranteElegant.Api.deps.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\bin\\Release\\net8.0\\RestauranteElegant.Api.runtimeconfig.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\bin\\Release\\net8.0\\RestauranteElegant.Api.staticwebassets.endpoints.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\bin\\Release\\net8.0\\RestauranteElegant.Tests.deps.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\bin\\Release\\net8.0\\RestauranteElegant.Tests.runtimeconfig.json,C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Tests\\UnitTests\\FacturaTests.cs"
+    },
+    {
+      "key": "1882A01D-54AB-4129-83A9-CDADA80F6DE3.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\.sonarqube\\out\\1"
+    },
+    {
+      "key": "1882A01D-54AB-4129-83A9-CDADA80F6DE3.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\.sonarqube\\out\\1\\Issues.json"
+    },
+    {
+      "key": "1882A01D-54AB-4129-83A9-CDADA80F6DE3.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\Andres\\Music\\RestaurantElegant\\RestauranteElegant.Api\\.sonarqube\\out\\1\\Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}

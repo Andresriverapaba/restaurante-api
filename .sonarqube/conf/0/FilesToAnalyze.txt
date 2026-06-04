@@ -1,0 +1,36 @@
+﻿C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Controllers\FacturasController.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Controllers\PedidosController.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Controllers\PlatosController.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Controllers\UsuariosController.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Data\appDbContext.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Data\AppDbContextFactory.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Data\SeedData.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Migrations\20251019071018_InicialLimpia.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Migrations\20251019071018_InicialLimpia.Designer.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Migrations\20251020025750_InicialAzure.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Migrations\20251020025750_InicialAzure.Designer.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Migrations\20251201032629_AddFactura.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Migrations\20251201032629_AddFactura.Designer.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Migrations\AppDbContextModelSnapshot.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Models\Factura.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Models\FacturaDetalle.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Models\Pedido.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Models\Plato.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Models\Usuario.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Program.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Services\JwtTokenService.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\obj\Debug\net8.0\RestauranteElegant.Api.GlobalUsings.g.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\obj\Debug\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\obj\Debug\net8.0\RestauranteElegant.Api.AssemblyInfo.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\obj\Debug\net8.0\RestauranteElegant.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\appsettings.Development.json
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\appsettings.json
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\RestauranteElegant.Api.http
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Properties\launchSettings.json
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Properties\ServiceDependencies\api-restaurant-elegant - Zip Deploy\profile.arm.json
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Properties\ServiceDependencies\restauranteelegant-api - Web Deploy\profile.arm.json
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Properties\PublishProfiles\api-restaurant-elegant - FTP.pubxml
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Properties\PublishProfiles\api-restaurant-elegant - Web Deploy.pubxml
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Properties\PublishProfiles\api-restaurant-elegant - Zip Deploy.pubxml
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Properties\PublishProfiles\api-restaurant-elegant - Zip Deploy1.pubxml
+C:\Users\Andres\Music\RestaurantElegant\RestauranteElegant.Api\Properties\PublishProfiles\restauranteelegant-api - Web Deploy.pubxml
